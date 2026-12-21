@@ -4,54 +4,53 @@ title: Recepty
 
 ## Vianočné pečivo
 
-- [Medvedie labky](./recepty/Medvedie_labky.md)
-- [Mazurky (lepené kolieska)](./recepty/Mazurky_lepené_kolieska.md)
-- [Vanilkové rožky](./recepty/Vanilkové_rožky.md)
-- [Medovníky](./recepty/Medovníky.md)
-- [Parížske paličky](./recepty/Parížske_paličky.md)
-- [Biskupský chlebíček](./recepty/Biskupský_chlebíček.md)
-- [Kokosové pusinky](./recepty/Kokosové_pusinky.md)
-- [Oplátky (griláž)](./recepty/Oplátky_griláž.md)
+- [Medvedie labky](./recepty/Medvedie_labky.html)
+- [Mazurky (lepené kolieska)](./recepty/Mazurky_lepené_kolieska.html)
+- [Vanilkové rožky](./recepty/Vanilkové_rožky.html)
+- [Medovníky](./recepty/Medovníky.html)
+- [Parížske paličky](./recepty/Parížske_paličky.html)
+- [Biskupský chlebíček](./recepty/Biskupský_chlebíček.html)
+- [Kokosové pusinky](./recepty/Kokosové_pusinky.html)
+- [Oplátky (griláž)](./recepty/Oplátky_griláž.html)
 
 ## Kysnuté cesto
 
-- [Makovník, orechovník](./recepty/Makovník,_orechovník.md)
-- [Kysnutý koláč (lepin)](./recepty/Kysnutý_koláč_lepin.md)
-- [Pečené buchty](./recepty/Pečené_buchty.md)
-- [Buchty na pare, knedľa](./recepty/Buchty_na_pare_knedľa.md)
-- [Bábovka](./recepty/Bábovka.md)
-- [Bagely](./recepty/Bagely.md)
-- [Focaccia](./recepty/Focaccia.md)
-- [Kysnutý jablkový koláč](./recepty/Kysnutý_jablkový_koláč.md)
+- [Makovník, orechovník](./recepty/Makovník_orechovník.html)
+- [Kysnutý koláč (lepin)](./recepty/Kysnutý_koláč_lepin.html)
+- [Pečené buchty](./recepty/Pečené_buchty.html)
+- [Buchty na pare, knedľa](./recepty/Buchty_na_pare_knedľa.html)
+- [Bábovka](./recepty/Bábovka.html)
+- [Focaccia](./recepty/Focaccia.html)
+- [Kysnutý jablkový koláč](./recepty/Kysnutý_jablkový_koláč.html)
 
 ## Iné koláče
 
-- [Banánový chlebík](./recepty/Banánový_chlebík.md)
-- [Piškótová bublanina](./recepty/Piškótová_bublanina.md)
-- [Rýchla bublanina](./recepty/Rýchla_bublanina.md)
-- [Piškótová roláda](./recepty/Piškótová_roláda.md)
-- [Boldyziar torta](./recepty/Boldyziar_torta.md)
-- [Cheesecake](./recepty/Cheesecake.md)
-- [Rumové rezy](./recepty/Rumové_rezy.md)
-- [Srňací chrbát](./recepty/Srňací_chrbát.md)
-- [Ananásová torta](./recepty/Ananásová_torta.md)
+- [Banánový chlebík](./recepty/Banánový_chlebík.html)
+- [Piškótová bublanina](./recepty/Piškótová_bublanina.html)
+- [Rýchla bublanina](./recepty/Rýchla_bublanina.html)
+- [Piškótová roláda](./recepty/Piškótová_roláda.html)
+- [Boldyziar torta](./recepty/Boldyziar_torta.html)
+- [Cheesecake](./recepty/Cheesecake.html)
+- [Rumové rezy](./recepty/Rumové_rezy.html)
+- [Srňací chrbát](./recepty/Srňací_chrbát.html)
+- [Ananásová torta](./recepty/Ananásová_torta.html)
 - [Staroviedenská čokoládová
-  torta](./recepty/Staroviedenská_čokoládová_torta.md)
-- [Medové kocky v kokose](./recepty/Medové_kocky_v_kokose.md)
-- [Jablkové pité](./recepty/Jablkové_pité.md)
+  torta](./recepty/Staroviedenská_čokoládová_torta.html)
+- [Medové kocky v kokose](./recepty/Medové_kocky_v_kokose.html)
+- [Jablkové pité](./recepty/Jablkové_pité.html)
 
 ## Iné
 
-- [Kotlíkový guláš](./recepty/Kotlíkový_guláš.md)
-- [Zaváranie](./recepty/Zaváranie.md)
-- [Mäsové guličky](./recepty/Mäsové_guličky.md)
-- [Vafle](./recepty/Vafle.md)
+- [Kotlíkový guláš](./recepty/Kotlíkový_guláš.html)
+- [Zaváranie](./recepty/Zaváranie.html)
+- [Mäsové guličky](./recepty/Mäsové_guličky.html)
+- [Vafle](./recepty/Vafle.html)
 
 ## Plnky, polevy a iné súčasti
 
 - [Mrvenica na
-  koláč](./recepty/Kysnutý_koláč_(lepin)#Posýpka,_mrvenica.md)
-- [Rumová poleva](./recepty/Rumové_rezy#Rumová_poleva.md)
-- [Čokoládová poleva](./recepty/Srňací_chrbát#Poleva.md)
-- [Ananásová plnka do torty](./recepty/Ananásová_torta#Plnka.md)
+  koláč](./recepty/Kysnutý_koláč_lepin.html#posýpka-mrvenica)
+- [Rumová poleva](./recepty/Rumové_rezy.html#rumová_poleva)
+- [Čokoládová poleva](./recepty/Srňací_chrbát.html#poleva)
+- [Ananásová plnka do torty](./recepty/Ananásová_torta.html#plnka)
 

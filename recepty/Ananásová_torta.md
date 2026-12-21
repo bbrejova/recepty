@@ -18,7 +18,7 @@ Vychladnutú tortu dvakrát prerežeme, pláty netrieme ríbezlovým rôsolom
 alebo lekvárom a naplníme plnkou. Boky natrieme tiež a posypeme
 opraženými orieškami (ak na boky nevyjde plnka, stačí rozmiešať maslo s
 cukrom). Vrch polejeme [čokoládovou
-polevou](Srňací_chrbát#Poleva "wikilink") a tortu dobre vychladíme.
+polevou](./Srňací_chrbát.html#poleva) a tortu dobre vychladíme.
 
 ### Plnka
 

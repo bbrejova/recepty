@@ -11,7 +11,7 @@ Spolu treba 280g lieskovcov, opražených, olúpaných a pomletých.
 
 Ušľahať sneh, pridať cukor, pridať po jednom žĺtky, nakoniec lieskovce a
 strúhanku. Piecť pri nízkej teplote, ako [srňací
-chrbát](srňací_chrbát "wikilink"). Potom rozkrojiť na tri pláty a
+chrbát](./Srňací_chrbát.html). Potom rozkrojiť na tri pláty a
 naplniť plnkou.
 
 Plnka:
