@@ -18,6 +18,8 @@ polevou.
 
 Na náš hlboký tenký plech sú dobré 4 vajcia a poleva z 200g cukru.
 
+Na veľký hlboký plechový plech 6 vajec a poleva z 400g cukru.
+
 ### Rumová poleva
 
 600g práškového cukru, rum
