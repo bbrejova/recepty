@@ -1,0 +1,8 @@
+theme: minima
+exclude: [README.md]
+
+title: Vinkowiki recepty
+
+
+header_pages:
+  - index.md
