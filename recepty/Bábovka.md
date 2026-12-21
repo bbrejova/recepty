@@ -20,4 +20,3 @@ nepripaľovala. Teplú bábovku posypeme práškovým cukrom.
 Stačí na bábovkovú formu plus chlebíkovú (iba bábovková by bola 400g
 múky)
 
-[Category:Recepty](Category:Recepty "wikilink")

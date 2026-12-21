@@ -15,4 +15,3 @@ minút.
 V jablkovej verzii môžeme 30g múky nahradíť mletým makom, potom je koláč
 suchší a hutnejší. Namiesto čokolády sa do neho hodia hrozienka.
 
-[Category:Recepty](Category:Recepty "wikilink")

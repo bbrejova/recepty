@@ -10,4 +10,3 @@ Vypracovať cesto, nechať stuhnúť v chladničke, vyvaľkať na tenko,
 vykrajovať kolieska. Horné koliesko má dierku. Zlepovať lekvárom. Asi
 dva plechy, ale zlepia sa po dvoch.
 
-[Category:Recepty](Category:Recepty "wikilink")

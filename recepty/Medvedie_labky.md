@@ -12,4 +12,3 @@ jeden plech.
 
 Trochu viac než sa zmestí do našich formičiek, mierne zníž dávku.
 
-[Category:Recepty](Category:Recepty "wikilink")

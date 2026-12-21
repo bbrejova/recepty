@@ -35,4 +35,3 @@ Inšpirácie:
 - [5](http://www.recepty-varenie.eu/recept/najlepsi-hovadzi-kotlikovy-gulas)
 - [6](http://varecha.pravda.sk/recepty/kotlikovy-gulas-fotorecept/10878-recept.html)
 
-[Category:Recepty](Category:Recepty "wikilink")

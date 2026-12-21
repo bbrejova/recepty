@@ -39,4 +39,3 @@ dôkladne stuhnúť na vzduchu. Stačí na polovičnú dávku medovníkov. Pekne
 vyzerá na koláčikoch s reliéfom, napr. z formičiek na medvedie labky
 alebo odtláčať niečo pri vykrajovaní.
 
-[Category:Recepty](Category:Recepty "wikilink")

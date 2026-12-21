@@ -30,4 +30,3 @@ polevou. Teplé posypať práškovým cukrom, aby bolo sladké aj cesto.
 Možno trochu menej masla (70g). Vyplní takmer všetky formičky a celý
 veľký plech.
 
-[Category:Recepty](Category:Recepty "wikilink")

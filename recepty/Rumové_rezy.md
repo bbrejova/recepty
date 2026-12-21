@@ -22,4 +22,3 @@ Na náš hlboký tenký plech sú dobré 4 vajcia a poleva z 200g cukru.
 
 600g práškového cukru, rum
 
-[Category:Recepty](Category:Recepty "wikilink")

@@ -27,4 +27,3 @@ z 4 žĺtok + 2 PL cukru + múka + mlieko aby bola plnka ľahšia a
 šťavnatejšia). 210g masla vymiešať, pridať žĺtkový krém, oriešky a
 karamel.
 
-[Category:Recepty](Category:Recepty "wikilink")

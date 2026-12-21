@@ -65,4 +65,3 @@ kôru.
 Zmiešame sypké suroviny, rozsypeme po rozvaľkanom ceste, pokvapkáme
 rozpusteným maslom, rozložíme hrozienka. Asi na 2 záviny.
 
-[Category:Recepty](Category:Recepty "wikilink")

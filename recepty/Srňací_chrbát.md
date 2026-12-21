@@ -23,4 +23,3 @@ alt="Srnaci_chrbat_1.jpg" />
 <img src="Srnaci_chrbat_2.jpg" title="Srnaci_chrbat_2.jpg" width="250"
 alt="Srnaci_chrbat_2.jpg" />
 
-[Category:Recepty](Category:Recepty "wikilink")

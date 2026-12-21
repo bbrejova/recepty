@@ -29,4 +29,3 @@ vajcia, 1.75 šálky mlieka, 0.5 šálky oleja
 Vyšľahať sneh z bielkov. Vyšľahať žĺtky s cukrom, pridať mlieko, potom
 múku zmiešanú s práškom a soľou, a nakoniec olej. Jemne vmiešať sneh.
 
-[Category:Recepty](Category:Recepty "wikilink")

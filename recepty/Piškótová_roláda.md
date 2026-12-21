@@ -10,4 +10,3 @@ Zdroj: Vinařovci
 
 Vyšlahať sneh, všlahať cukor, potom pridať žĺtky a nakoniec múku.
 
-[Category:Recepty](Category:Recepty "wikilink")

@@ -13,4 +13,3 @@ tepla obaľovať vo vanilkovom cukre.
 
 Trochu viac než sa zmestí na jeden plech, mierne zníž dávku.
 
-[Category:Recepty](Category:Recepty "wikilink")

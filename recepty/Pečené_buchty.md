@@ -11,4 +11,3 @@ plnka, 70g tuku na mastenie
 Po vymiesení a vykysnutí sa vaľká na hrúbku 1cm, rozkrája na štvorce,
 tie sa plnia a zo všetkých strán potierajú maslom.
 
-[Category:Recepty](Category:Recepty "wikilink")

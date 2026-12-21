@@ -19,4 +19,3 @@ Dobré ovocie: čerešne alebo višne (pokiaľ možno odkôstkované), ríbezle.
 V zime mrazené maliny, cranberries, jablko nakrájané na kúsky, posekané
 orechy, posekaná čokoláda.
 
-[Category:Recepty](Category:Recepty "wikilink")

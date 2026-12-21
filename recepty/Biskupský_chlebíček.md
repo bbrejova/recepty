@@ -14,4 +14,3 @@ oboje na drobno)
 Naplní formu na srnší chrbát plus tenšiu vrstvu v chlebíkovej forme,
 možno lepšie by bolo pridať 3 celé vajcia.
 
-[Category:Recepty](Category:Recepty "wikilink")

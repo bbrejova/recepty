@@ -39,4 +39,3 @@ width="280" alt="Ananasova_torta_2.jpg" />
 <img src="Ananasova_torta_3.jpg" title="Ananasova_torta_3.jpg"
 width="280" alt="Ananasova_torta_3.jpg" />
 
-[Category:Recepty](Category:Recepty "wikilink")

@@ -27,4 +27,3 @@ Alternatíva, maková plnka pod slivky: 60g maku, 60ml vody, 45g cukru,
 Uvariť cukor s vodou, pridať mak a škoricu, rozmrviť/rozotrieť na cesto,
 na to slivky.
 
-[Category:Recepty](Category:Recepty "wikilink")

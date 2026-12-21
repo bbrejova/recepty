@@ -2,10 +2,6 @@
 title: Recepty
 ---
 
----
-title: Recepty
----
-
 ## Vianočné pečivo
 
 - [Medvedie labky](./recepty/Medvedie_labky.md)

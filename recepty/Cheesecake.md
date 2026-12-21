@@ -27,4 +27,3 @@ ich len zľahka vmiešame. Pečieme asi 45-60 minút na 160C v jenskej mise
 vymastenej a vysypanej strúhankou, ktorú postavíme do pekáča s horúcou
 vodou.
 
-[Category:Recepty](Category:Recepty "wikilink")
