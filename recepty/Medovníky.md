@@ -3,14 +3,17 @@ title: Medovníky
 ---
 
 
-4 vajcia, 180g masla, 250g cukru (málo sladké, skús pridať), 5PL medu, 2
-rovné ČL sódy bikarbóny, 900g polohrubej múky (časť môže byť ražná)
+4 vajcia, 180g masla, 250g cukru (málo sladké, skús pridať ale ok, ak
+dáme cukrovú polevu), 5PL medu, 2 rovné ČL sódy bikarbóny, 900g
+polohrubej múky (alebo trochu menej)
 
 Korenie: 1čl klinčeky, 1čl anýz, 1čl škorica, 1čl badián, 1/2čl nové
 korenie, 1/2čl koriander (spolu 5čl) Skús pridať trochu kakaa aby boli
 tmavšie.
 
-Stačí aj polovičná dávka.
+Stačí aj polovičná dávka, vyjde 1 plech komét a hviezd, 1 plech
+srdiečok, 1.ť plechu medvedích labiek, čo použije všetky formičky a
+ešte zopár posledných tvarov.
 
 Vymiešame maslo, cukor a korenie, po jednom pridáme vajcia, potom
 rozpustený med. Pridáme múku zmiešanú so sódou bikarbónou. Necháme stáť

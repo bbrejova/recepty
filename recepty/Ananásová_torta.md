@@ -32,10 +32,6 @@ vychladnúť. Z kompótu vytlačíme čo najviac štavy a nakrájame ho na
 maličké kúsky. Maslo s práškovým cukrom dobre vymiešame, pridáme
 vychladnutú kašičku a nakoniec opatrne primiešame kompót bez šťavy.
 
-<img src="Ananasova_torta_1.jpg" title="Ananasova_torta_1.jpg"
-width="280" alt="Ananasova_torta_1.jpg" />
-<img src="Ananasova_torta_2.jpg" title="Ananasova_torta_2.jpg"
-width="280" alt="Ananasova_torta_2.jpg" />
-<img src="Ananasova_torta_3.jpg" title="Ananasova_torta_3.jpg"
-width="280" alt="Ananasova_torta_3.jpg" />
-
+{% include figure.html src="Ananasova_torta_1.jpg" caption="" width="250px" %}
+{% include figure.html src="Ananasova_torta_2.jpg" caption="" width="250px" %}
+{% include figure.html src="Ananasova_torta_3.jpg" caption="" width="250px" %}

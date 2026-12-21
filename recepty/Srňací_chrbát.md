@@ -18,8 +18,6 @@ lekvárom a poliať polevou. Nechať stuhnúť.
 
 70g masla, 70g cukru, 1PL mlieka, 2PL kakaa,
 
-<img src="Srnaci_chrbat_1.jpg" title="Srnaci_chrbat_1.jpg" width="250"
-alt="Srnaci_chrbat_1.jpg" />
-<img src="Srnaci_chrbat_2.jpg" title="Srnaci_chrbat_2.jpg" width="250"
-alt="Srnaci_chrbat_2.jpg" />
+{% include figure.html src="Srnaci_chrbat_1.jpg" caption="" width="250px" %}
+{% include figure.html src="Srnaci_chrbat_1.jpg" caption="" width="250px" %}
 
